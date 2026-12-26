@@ -1,0 +1,17 @@
+
+job_id,job_title,company,location,experience,salary_min,salary_max,description
+1,Data Analyst,DataNova,Chennai,0-2 years,400000,700000,"Analyze datasets using Python SQL Excel Power BI statistics and data visualization"
+2,Data Scientist,InsightWorks,Bangalore,1-3 years,600000,1000000,"Build machine learning models using Python Pandas NumPy Scikit-learn statistics and SQL"
+3,Machine Learning Engineer,AIForge,Hyderabad,2-4 years,700000,1200000,"Develop machine learning systems using Python TensorFlow PyTorch Docker and AWS"
+4,Python Developer,CodeNest,Chennai,0-2 years,350000,650000,"Develop backend applications using Python Django REST APIs SQL Git and Linux"
+5,Business Analyst,MarketMind,Mumbai,1-3 years,450000,800000,"Analyze business requirements using Excel SQL Power BI Tableau and communication skills"
+6,Data Engineer,CloudBridge,Bangalore,2-4 years,650000,1100000,"Build data pipelines using Python SQL Apache Spark AWS Docker and Linux"
+7,Frontend Developer,PixelCraft,Chennai,0-2 years,350000,650000,"Build responsive interfaces using HTML CSS JavaScript React and Git"
+8,Backend Developer,DevSphere,Pune,1-3 years,450000,850000,"Develop backend services using Java Python REST APIs SQL Docker and Git"
+9,AI Engineer,NeuralWorks,Bangalore,2-4 years,800000,1400000,"Develop AI applications using Python NLP deep learning TensorFlow PyTorch and machine learning"
+10,Cloud Engineer,CloudAxis,Hyderabad,1-3 years,550000,950000,"Manage cloud infrastructure using AWS Azure Docker Kubernetes Linux and Python"
+11,Data Analyst,AnalyticsHub,Coimbatore,0-2 years,380000,680000,"Create reports and dashboards using SQL Excel Tableau Power BI Python and statistics"
+12,Data Scientist,DataOrbit,Chennai,2-4 years,700000,1150000,"Apply machine learning NLP Python Pandas Scikit-learn SQL and data visualization"
+13,Java Developer,AppMatrix,Hyderabad,1-3 years,400000,750000,"Build applications using Java Spring Boot REST APIs MySQL Git and Docker"
+14,DevOps Engineer,InfraStack,Bangalore,2-4 years,650000,1100000,"Automate deployments using Linux Docker Kubernetes AWS Git and CI CD"
+15,Database Developer,QueryLabs,Chennai,0-2 years,350000,650000,"Design databases using SQL PostgreSQL MySQL database management and Python"
